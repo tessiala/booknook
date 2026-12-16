@@ -5,6 +5,7 @@ import { useShelf } from "./hooks/useShelf";
 import { exportShelfPng } from "./utils/exportPng";
 import BackgroundPicker from "./components/BackgroundPicker";
 import NookPicker from "./components/NookPicker";
+import ObjectPicker from "./components/ObjectPicker";
 import Shelf from "./components/Shelf";
 import ShelfTabs from "./components/ShelfTabs";
 import Stats from "./components/Stats";
@@ -23,6 +24,7 @@ export default function App() {
     reorder,
     addBooks,
     addNook,
+    addObject,
     removeItem,
     straighten,
     sortColor,
@@ -120,6 +122,7 @@ export default function App() {
               />
               <BackgroundPicker bgId={bgId} onSelect={setBgId} />
               <NookPicker onAdd={addNook} />
+              <ObjectPicker onAdd={addObject} />
             </motion.div>
           )}
         </AnimatePresence>

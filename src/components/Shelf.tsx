@@ -3,6 +3,7 @@ import { SHELF_H, SHELF_W } from "../constants";
 import type { Background, ShelfItem } from "../types";
 import { shade } from "../utils/color";
 import Book from "./Book";
+import DecorObject from "./DecorObject";
 import Nook from "./Nook";
 
 export default function Shelf({
@@ -77,8 +78,10 @@ export default function Shelf({
                   >
                     {it.type === "book" ? (
                       <Book it={it} renderMode={renderMode} onDelete={() => onRemove(it.uid)} />
-                    ) : (
+                    ) : it.type === "nook" ? (
                       <Nook it={it} renderMode={renderMode} onDelete={() => onRemove(it.uid)} />
+                    ) : (
+                      <DecorObject it={it} renderMode={renderMode} onDelete={() => onRemove(it.uid)} />
                     )}
                   </Reorder.Item>
                 ))}

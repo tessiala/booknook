@@ -11,6 +11,10 @@ function nook(uid: string): NookItem {
   return { uid, type: "nook", nookId: "cozy", nom: "Salon de lecture", img: "x.jpg", w: 132, h: 225 };
 }
 
+function decor(uid: string): ShelfItem {
+  return { uid, type: "object", objectId: "chat", nom: "Chat", img: "x.jpg", w: 120, h: 90 };
+}
+
 describe("straightenItems", () => {
   it("redresse les livres penchés sans toucher aux nooks", () => {
     const items: ShelfItem[] = [book("b1", "#ff0000", 180, -4), nook("n1"), book("b2", "#00ff00", 160, 3)];
@@ -33,10 +37,10 @@ describe("sortByColor", () => {
     expect([...hues].sort((a, b) => a - b)).toEqual(hues);
   });
 
-  it("place les nooks après les livres", () => {
-    const items: ShelfItem[] = [nook("n1"), book("b1", "#ff0000", 170), nook("n2")];
+  it("place les nooks et objets après les livres", () => {
+    const items: ShelfItem[] = [decor("o1"), nook("n1"), book("b1", "#ff0000", 170), nook("n2")];
     const out = sortByColor(items);
-    expect(out.map((i) => i.uid)).toEqual(["b1", "n1", "n2"]);
+    expect(out.map((i) => i.uid)).toEqual(["b1", "o1", "n1", "n2"]);
   });
 });
 

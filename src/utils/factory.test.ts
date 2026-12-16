@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { makeBook, makeNook, makeShelf } from "./factory";
+import { makeBook, makeNook, makeObject, makeShelf } from "./factory";
 import { NOOKS } from "../data/nooks";
+import { OBJECTS } from "../data/objects";
 import { SPINE_COLORS } from "../data/spineColors";
 import { NOOK_H, NOOK_W } from "../constants";
 
@@ -43,6 +44,22 @@ describe("makeNook", () => {
 
   it("retombe sur le premier nook si l'id est inconnu", () => {
     expect(makeNook("inconnu").nookId).toBe(NOOKS[0].id);
+  });
+});
+
+describe("makeObject", () => {
+  it("reprend les dimensions et l'image de l'objet choisi", () => {
+    const o = makeObject("dragon");
+    expect(o.type).toBe("object");
+    expect(o.objectId).toBe("dragon");
+    expect(o.w).toBe(OBJECTS.find((x) => x.id === "dragon")!.w);
+    expect(o.h).toBe(OBJECTS.find((x) => x.id === "dragon")!.h);
+    expect(o.img).toBe(OBJECTS.find((x) => x.id === "dragon")!.img);
+    expect(o.uid).toMatch(/^o\d+$/);
+  });
+
+  it("retombe sur le premier objet si l'id est inconnu", () => {
+    expect(makeObject("inconnu").objectId).toBe(OBJECTS[0].id);
   });
 });
 

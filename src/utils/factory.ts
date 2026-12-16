@@ -1,7 +1,8 @@
 import { NOOK_H, NOOK_W } from "../constants";
 import { NOOKS } from "../data/nooks";
+import { OBJECTS } from "../data/objects";
 import { SPINE_COLORS } from "../data/spineColors";
-import type { BookItem, NookItem, ShelfData } from "../types";
+import type { BookItem, NookItem, ObjectItem, ShelfData } from "../types";
 
 let uidSeq = 0;
 let shelfSeq = 1;
@@ -35,4 +36,9 @@ export function makeBook(): BookItem {
 export function makeNook(nookId: string): NookItem {
   const ref = NOOKS.find((n) => n.id === nookId) || NOOKS[0];
   return { uid: `n${++uidSeq}`, type: "nook", nookId: ref.id, nom: ref.nom, img: ref.img, w: NOOK_W, h: NOOK_H };
+}
+
+export function makeObject(objectId: string): ObjectItem {
+  const ref = OBJECTS.find((o) => o.id === objectId) || OBJECTS[0];
+  return { uid: `o${++uidSeq}`, type: "object", objectId: ref.id, nom: ref.nom, img: ref.img, w: ref.w, h: ref.h };
 }

@@ -6,7 +6,7 @@ export function isShelfItem(x: unknown): x is ShelfItem {
     !!x &&
     typeof x === "object" &&
     typeof (x as ShelfItem).uid === "string" &&
-    ((x as ShelfItem).type === "book" || (x as ShelfItem).type === "nook")
+    ((x as ShelfItem).type === "book" || (x as ShelfItem).type === "nook" || (x as ShelfItem).type === "object")
   );
 }
 

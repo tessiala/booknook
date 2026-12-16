@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import type { PersistedState, ShelfItem } from "../types";
-import { makeBook, makeNook, makeShelf } from "../utils/factory";
+import { makeBook, makeNook, makeObject, makeShelf } from "../utils/factory";
 import { buildShareUrl } from "../utils/share";
 import { shuffleItems, sortByColor, sortByHeight, straightenItems } from "../utils/sort";
 import { loadInitialState, parseImportedState, saveState } from "../utils/storage";
@@ -75,6 +75,14 @@ export function useShelf() {
     (nookId: string) => {
       updateActive((items) => [...items, makeNook(nookId)]);
       showToast("Book nook ajouté — glissez-le entre vos livres !");
+    },
+    [updateActive, showToast]
+  );
+
+  const addObject = useCallback(
+    (objectId: string) => {
+      updateActive((items) => [...items, makeObject(objectId)]);
+      showToast("Objet ajouté — glissez-le sur l'étagère !");
     },
     [updateActive, showToast]
   );
@@ -159,6 +167,7 @@ export function useShelf() {
     reorder,
     addBooks,
     addNook,
+    addObject,
     removeItem,
     straighten,
     sortColor,

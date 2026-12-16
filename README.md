@@ -27,6 +27,7 @@ npm test        # tests Vitest (utils couleur + tris)
 - **Plusieurs étagères** empilées, avec onglets pour passer de l'une à l'autre
 - 6 fonds d'étagère (salon, chêne, nuit, coucher de soleil, forêt, néon)
 - 6 book nooks insérables en plusieurs exemplaires, lueur chaude en mode rendu
+- **22 objets déco** (plante, chat, dragon, lanterne…) posables sur l'étagère, déplaçables au doigt
 - Mode rendu : vignettage + halo lumineux
 - **Export PNG** de l'étagère (bouton 📸, image 2x)
 - **Export / import JSON** de la composition complète

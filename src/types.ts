@@ -18,7 +18,17 @@ export type NookItem = {
   h: number;
 };
 
-export type ShelfItem = BookItem | NookItem;
+export type ObjectItem = {
+  uid: string;
+  type: "object";
+  objectId: string;
+  nom: string;
+  img: string;
+  w: number;
+  h: number;
+};
+
+export type ShelfItem = BookItem | NookItem | ObjectItem;
 
 export type NookDef = {
   id: string;
@@ -34,6 +44,14 @@ export type ShelfData = {
 export type PersistedState = {
   shelves: ShelfData[];
   bgId: string;
+};
+
+export type ObjectDef = {
+  id: string;
+  nom: string;
+  img: string;
+  w: number;
+  h: number;
 };
 
 export type Background = {

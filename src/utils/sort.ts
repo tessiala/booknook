@@ -7,18 +7,18 @@ export function straightenItems(items: ShelfItem[]): ShelfItem[] {
 
 export function sortByColor(items: ShelfItem[]): ShelfItem[] {
   const books = items.filter((i) => i.type === "book");
-  const nooks = items.filter((i) => i.type === "nook");
+  const others = items.filter((i) => i.type !== "book");
   books.sort((a, b) => hexHue(a.color) - hexHue(b.color));
   books.forEach((b) => (b.tilt = 0));
-  return [...books, ...nooks];
+  return [...books, ...others];
 }
 
 export function sortByHeight(items: ShelfItem[]): ShelfItem[] {
   const books = items.filter((i) => i.type === "book");
-  const nooks = items.filter((i) => i.type === "nook");
+  const others = items.filter((i) => i.type !== "book");
   books.sort((a, b) => b.h - a.h);
   books.forEach((b) => (b.tilt = 0));
-  return [...books, ...nooks];
+  return [...books, ...others];
 }
 
 export function shuffleItems(items: ShelfItem[]): ShelfItem[] {
