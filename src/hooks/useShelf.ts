@@ -1,103 +1,162 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { STORAGE_KEY } from "../constants";
-import type { ShelfItem } from "../types";
-import { makeBook, makeNook, syncUidSeq } from "../utils/factory";
-import { SHELF_W } from "../constants";
+import type { PersistedState, ShelfItem } from "../types";
+import { makeBook, makeNook, makeShelf } from "../utils/factory";
+import { buildShareUrl } from "../utils/share";
 import { shuffleItems, sortByColor, sortByHeight, straightenItems } from "../utils/sort";
-
-type Stored = { items?: ShelfItem[]; bgId?: string };
-
-function loadStored(): Stored {
-  try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
-    if (!raw) return {};
-    const d = JSON.parse(raw) as Stored;
-    if (Array.isArray(d.items)) {
-      const maxUid = d.items.reduce((m, it) => {
-        const n = parseInt(String(it.uid).replace(/^[a-z]/, ""), 10);
-        return Math.max(m, isNaN(n) ? 0 : n);
-      }, 0);
-      syncUidSeq(maxUid);
-    }
-    return d;
-  } catch {
-    return {};
-  }
-}
+import { loadInitialState, parseImportedState, saveState } from "../utils/storage";
 
 export function useShelf() {
-  const [items, setItems] = useState<ShelfItem[]>(() => loadStored().items ?? []);
-  const [bgId, setBgId] = useState<string>(() => loadStored().bgId ?? "salon");
+  const [state, setState] = useState<PersistedState>(() => loadInitialState());
+  const [activeId, setActiveId] = useState<string>("");
   const [toast, setToast] = useState<string | null>(null);
 
   useEffect(() => {
-    try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify({ items, bgId }));
-    } catch {
-      /* stockage indisponible */
-    }
-  }, [items, bgId]);
+    saveState(state);
+  }, [state]);
 
   const showToast = useCallback((msg: string) => {
     setToast(msg);
     window.setTimeout(() => setToast(null), 2000);
   }, []);
 
-  const addBooks = useCallback((n: number) => {
-    setItems((prev) => [...prev, ...Array.from({ length: n }, () => makeBook())]);
+  const shelves = state.shelves;
+  const activeIdEff = shelves.some((s) => s.id === activeId) ? activeId : shelves[0]?.id ?? "";
+  const activeShelf = useMemo(
+    () => shelves.find((s) => s.id === activeIdEff) ?? shelves[0],
+    [shelves, activeIdEff]
+  );
+
+  const updateShelf = useCallback(
+    (shelfId: string, fn: (items: ShelfItem[]) => ShelfItem[]) => {
+      setState((prev) => ({
+        ...prev,
+        shelves: prev.shelves.map((s) => (s.id === shelfId ? { ...s, items: fn(s.items) } : s)),
+      }));
+    },
+    []
+  );
+
+  const updateActive = useCallback(
+    (fn: (items: ShelfItem[]) => ShelfItem[]) => updateShelf(activeIdEff, fn),
+    [updateShelf, activeIdEff]
+  );
+
+  const setBgId = useCallback((bgId: string) => {
+    setState((prev) => ({ ...prev, bgId }));
   }, []);
 
-  const addNook = useCallback(
-    (nookId: string) => {
-      setItems((prev) => [...prev, makeNook(nookId)]);
-      showToast("Book nook ajouté — glissez-le entre vos livres !");
+  const addShelf = useCallback(() => {
+    const shelf = makeShelf();
+    setState((prev) => ({ ...prev, shelves: [...prev.shelves, shelf] }));
+    setActiveId(shelf.id);
+    showToast("Nouvelle étagère ajoutée 🪵");
+  }, [showToast]);
+
+  const removeShelf = useCallback(
+    (shelfId: string) => {
+      setState((prev) =>
+        prev.shelves.length <= 1 ? prev : { ...prev, shelves: prev.shelves.filter((s) => s.id !== shelfId) }
+      );
+      showToast("Étagère supprimée");
     },
     [showToast]
   );
 
-  const removeItem = useCallback((uid: string) => {
-    setItems((prev) => prev.filter((i) => i.uid !== uid));
-  }, []);
+  const reorder = useCallback((shelfId: string, items: ShelfItem[]) => updateShelf(shelfId, () => items), [updateShelf]);
+
+  const addBooks = useCallback(
+    (n: number) => {
+      updateActive((items) => [...items, ...Array.from({ length: n }, () => makeBook())]);
+    },
+    [updateActive]
+  );
+
+  const addNook = useCallback(
+    (nookId: string) => {
+      updateActive((items) => [...items, makeNook(nookId)]);
+      showToast("Book nook ajouté — glissez-le entre vos livres !");
+    },
+    [updateActive, showToast]
+  );
+
+  const removeItem = useCallback(
+    (shelfId: string, uid: string) => {
+      updateShelf(shelfId, (items) => items.filter((i) => i.uid !== uid));
+    },
+    [updateShelf]
+  );
 
   const straighten = useCallback(() => {
-    setItems((prev) => straightenItems(prev));
+    updateActive(straightenItems);
     showToast("Livres redressés 🧹");
-  }, [showToast]);
+  }, [updateActive, showToast]);
 
   const sortColor = useCallback(() => {
-    setItems((prev) => sortByColor(prev));
+    updateActive(sortByColor);
     showToast("Rangés par couleur 🌈");
-  }, [showToast]);
+  }, [updateActive, showToast]);
 
   const sortHeight = useCallback(() => {
-    setItems((prev) => sortByHeight(prev));
+    updateActive(sortByHeight);
     showToast("Rangés par hauteur 📏");
-  }, [showToast]);
+  }, [updateActive, showToast]);
 
   const shuffle = useCallback(() => {
-    setItems((prev) => shuffleItems(prev));
+    updateActive(shuffleItems);
     showToast("Mélangé 🎲");
-  }, [showToast]);
+  }, [updateActive, showToast]);
 
-  const clearAll = useCallback(() => {
-    setItems([]);
+  const clearShelf = useCallback(() => {
+    updateActive(() => []);
     showToast("Étagère vidée");
-  }, [showToast]);
+  }, [updateActive, showToast]);
 
-  const books = useMemo(() => items.filter((i) => i.type === "book"), [items]);
-  const nooks = useMemo(() => items.filter((i) => i.type === "nook"), [items]);
-  const usedWidth = useMemo(
-    () => items.reduce((s, i) => s + i.w, 0) + Math.max(0, items.length - 1) * 2,
-    [items]
+  const exportJson = useCallback(() => {
+    const payload = { app: "bookshelf-studio", version: 2, ...state };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "bookshelf-studio.json";
+    a.click();
+    URL.revokeObjectURL(url);
+    showToast("Étagère exportée en JSON 💾");
+  }, [state, showToast]);
+
+  const importJson = useCallback(
+    (text: string) => {
+      const parsed = parseImportedState(text);
+      if (!parsed) {
+        showToast("Fichier JSON invalide ❌");
+        return;
+      }
+      setState(parsed);
+      showToast("Étagère importée 📂");
+    },
+    [showToast]
   );
-  const fillPct = Math.round((usedWidth / SHELF_W) * 100);
+
+  const copyShareLink = useCallback(async () => {
+    const url = buildShareUrl(state, window.location.origin, window.location.pathname);
+    try {
+      await navigator.clipboard.writeText(url);
+      showToast("🔗 Lien de partage copié !");
+    } catch {
+      showToast("Impossible de copier le lien ❌");
+    }
+  }, [state, showToast]);
 
   return {
-    items,
-    setItems,
-    bgId,
+    shelves,
+    activeId: activeIdEff,
+    setActiveId,
+    activeShelf,
+    bgId: state.bgId,
     setBgId,
     toast,
+    addShelf,
+    removeShelf,
+    reorder,
     addBooks,
     addNook,
     removeItem,
@@ -105,9 +164,9 @@ export function useShelf() {
     sortColor,
     sortHeight,
     shuffle,
-    clearAll,
-    books,
-    nooks,
-    fillPct,
+    clearShelf,
+    exportJson,
+    importJson,
+    copyShareLink,
   };
 }

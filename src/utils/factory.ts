@@ -1,12 +1,21 @@
 import { NOOK_H, NOOK_W } from "../constants";
 import { NOOKS } from "../data/nooks";
 import { SPINE_COLORS } from "../data/spineColors";
-import type { BookItem, NookItem } from "../types";
+import type { BookItem, NookItem, ShelfData } from "../types";
 
 let uidSeq = 0;
+let shelfSeq = 1;
 
 export function syncUidSeq(max: number): void {
   uidSeq = Math.max(uidSeq, max);
+}
+
+export function syncShelfSeq(max: number): void {
+  shelfSeq = Math.max(shelfSeq, max);
+}
+
+export function makeShelf(): ShelfData {
+  return { id: `s${++shelfSeq}`, items: [] };
 }
 
 export function makeBook(): BookItem {

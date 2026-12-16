@@ -26,6 +26,16 @@ export type NookDef = {
   img: string;
 };
 
+export type ShelfData = {
+  id: string;
+  items: ShelfItem[];
+};
+
+export type PersistedState = {
+  shelves: ShelfData[];
+  bgId: string;
+};
+
 export type Background = {
   id: string;
   nom: string;
