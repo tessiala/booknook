@@ -1,0 +1,227 @@
+{
+  "site": {
+    "name": "TomBookNook",
+    "url": "https://tessiala.github.io/booknook/",
+    "locale": "fr_FR",
+    "retrievedAt": "2026-12-20"
+  },
+  "products": [
+    {
+      "id": "rolife-sakura-wine-alley",
+      "name": "Rolife Sakura Wine Alley TGB11",
+      "officialName": "Rolife Allée des vins de Sakura DIY Book Nook Étagère Insert TGB11",
+      "brand": "Rolife",
+      "sku": "TGB11",
+      "category": "Japon",
+      "summary": "Une ruelle japonaise animée avec izakaya, ramen et lanternes, dans un kit de 249 pièces.",
+      "description": "La Sakura Wine Alley recrée une rue de street food japonaise avec ses enseignes, ses tabourets, ses caisses de saké et ses lanternes. C’est un kit DIY adapté à un premier projet de difficulté moyenne.",
+      "image": "/booknook/images/products/rolife-sakura-wine-alley",
+      "imageAlt": "Book nook Rolife Sakura Wine Alley avec une ruelle japonaise, des lanternes et des fleurs de cerisier",
+      "officialUrl": "https://www.robotimeonline.com/fr-fr/products/rolife-sakura-wine-alley-diy-book-nook-shelf-insert-kit-tgb11",
+      "imageSource": "https://www.robotimeonline.com/cdn/shop/files/6391ace427ade714b70fb966024ae804_ec1fb335-8857-4c8f-81ee-0442eafde2b3.jpg?v=1736388080&width=1200",
+      "price": { "amount": 49.95, "currency": "EUR", "label": "49,95 €" },
+      "priceDate": "2026-12-20",
+      "availability": "En stock selon la fiche officielle consultée le 20/12/2026",
+      "specs": {
+        "pieces": "249 pièces",
+        "time": "3,5 h",
+        "difficulty": "3/5",
+        "size": "11,1 × 19,5 × 22,1 cm"
+      },
+      "features": [
+        "Scène de street food japonaise",
+        "Lanternes et détails lumineux",
+        "Kit en bois à assembler"
+      ],
+      "useCases": [
+        "Premier projet de difficulté moyenne",
+        "Cadeau pour un amateur de Japon",
+        "Décoration d’une bibliothèque"
+      ],
+      "sources": [
+        { "label": "Robotime Online — fiche produit", "url": "https://www.robotimeonline.com/fr-fr/products/rolife-sakura-wine-alley-diy-book-nook-shelf-insert-kit-tgb11" },
+        { "label": "Rolife — fiche produit", "url": "https://www.rolifeonline.com/fr-fr/products/rolife-book-nook-shelf-insert-sakura-wine-alley-tgb11" }
+      ]
+    },
+    {
+      "id": "rolife-sakura-densya",
+      "name": "Rolife Sakura Densya TGB01",
+      "officialName": "Rolife Sakura Densya DIY Book Nook Étagère Insert Kit TGB01",
+      "brand": "Rolife",
+      "sku": "TGB01",
+      "category": "Japon",
+      "summary": "Une scène printanière de Tokyo avec tramway et cerisiers, pour un projet plus ambitieux de 340 pièces.",
+      "description": "Le Sakura Densya transforme une étagère en rue tokyoïte printanière. Le fabricant indique une difficulté de 4/5 et un montage de six heures ; les piles et la colle peuvent ne pas être incluses.",
+      "image": "/booknook/images/products/rolife-sakura-densya",
+      "imageAlt": "Book nook Rolife Sakura Densya avec un tramway japonais et des cerisiers en fleurs",
+      "officialUrl": "https://www.robotimeonline.com/fr-fr/products/rolife-sakura-densya-3d-wooden-diy-miniature-house-book-nook-tgb01",
+      "imageSource": "https://cdn.shopify.com/s/files/1/0660/2765/1230/files/31e7e4427956b441e2368086f5f2f861.jpg?v=1723703894",
+      "price": { "amount": 43.95, "currency": "EUR", "label": "43,95 €" },
+      "priceDate": "2026-12-20",
+      "availability": "En stock selon la fiche officielle consultée le 20/12/2026",
+      "specs": {
+        "pieces": "340 pièces",
+        "time": "6 h",
+        "difficulty": "4/5",
+        "size": "19 × 11,5 × 22 cm"
+      },
+      "features": [
+        "Rue de Tokyo printanière",
+        "Tramway et cerisiers en fleurs",
+        "Éclairage chaud"
+      ],
+      "useCases": [
+        "Projet DIY ambitieux",
+        "Collection de scènes japonaises",
+        "Cadeau pour un bricoleur expérimenté"
+      ],
+      "sources": [
+        { "label": "Robotime Online — fiche produit", "url": "https://www.robotimeonline.com/fr-fr/products/rolife-sakura-densya-3d-wooden-diy-miniature-house-book-nook-tgb01" }
+      ]
+    },
+    {
+      "id": "rolife-librairie-tgb07",
+      "name": "Rolife Librairie rétro TGB07",
+      "officialName": "Rolife Librairie DIY Book Nook TGB07",
+      "brand": "Rolife",
+      "sku": "TGB07",
+      "category": "Librairie",
+      "summary": "Une librairie rétro inspirée de la Librairie de Shakespeare, avec 194 pièces et une insertion sans colle.",
+      "description": "Ce book nook librairie reprend l’ambiance chaleureuse d’une vieille librairie de quartier. Le fabricant précise une conception à insertion facile, sans colle pour relier les pièces.",
+      "image": "/booknook/images/products/rolife-librairie-tgb07",
+      "imageAlt": "Book nook Rolife Librairie rétro avec une vitrine de livres anciens et un intérieur chaleureux",
+      "officialUrl": "https://www.robotimeonline.com/fr-fr/products/rolife-bookstore-diy-book-nook-shelf-insert-kit-tgb07",
+      "imageSource": "https://cdn.shopify.com/s/files/1/0660/2765/1230/files/7d4f138a76b89f188e19b06535d8d011.jpg?v=1723703923",
+      "price": { "amount": 43.95, "currency": "EUR", "label": "43,95 €" },
+      "priceDate": "2026-12-20",
+      "availability": "En stock selon la fiche officielle consultée le 20/12/2026",
+      "specs": {
+        "pieces": "194 pièces",
+        "time": "3,5 h",
+        "difficulty": "3/5",
+        "size": "20 × 11,5 × 22 cm"
+      },
+      "features": [
+        "Librairie rétro littéraire",
+        "Insertion des pièces sans colle",
+        "Ambiance chaleureuse"
+      ],
+      "useCases": [
+        "Amateur de livres anciens",
+        "Premier projet de difficulté moyenne",
+        "Décoration d’un coin lecture"
+      ],
+      "sources": [
+        { "label": "Robotime Online — fiche produit", "url": "https://www.robotimeonline.com/fr-fr/products/rolife-bookstore-diy-book-nook-shelf-insert-kit-tgb07" }
+      ]
+    },
+    {
+      "id": "cutebee-corner-coffee-shop",
+      "name": "CUTEBEE Corner Coffee Shop",
+      "officialName": "CUTEBEE DIY Dollhouse Kit | CORNER COFFEE SHOP",
+      "brand": "CUTEBEE",
+      "sku": "CB25-CWGB402-OP0201",
+      "category": "Café",
+      "summary": "Un coin café londonien de 294 pièces avec éclairage tactile et un montage estimé à 5–8 heures.",
+      "description": "Le Corner Coffee Shop met en scène un café londonien avec son comptoir en marbre et ses détails miniatures. Le fabricant indique un éclairage tactile fonctionnant avec deux piles AAA.",
+      "image": "/booknook/images/products/cutebee-corner-coffee-shop",
+      "imageAlt": "Book nook CUTEBEE Corner Coffee Shop avec un comptoir en marbre et une ambiance de café",
+      "officialUrl": "https://www.cutebee.net/products/cutebee-diy-dollhouse-kit-kit-corner-coffee-shop",
+      "imageSource": "https://www.cutebee.net/cdn/shop/files/ChatGPT_2026_10_12_14_39_37.png?v=1791787198&width=1024",
+      "price": { "amount": 49.99, "currency": "USD", "label": "49,99 $ US" },
+      "priceDate": "2026-12-20",
+      "availability": "En stock selon la fiche officielle consultée le 20/12/2026",
+      "specs": {
+        "pieces": "294 pièces",
+        "time": "5–8 h",
+        "difficulty": "4/5",
+        "size": "H 17 × W 13 × L 21 cm"
+      },
+      "features": [
+        "Coin café londonien",
+        "Éclairage tactile",
+        "Deux piles AAA nécessaires"
+      ],
+      "useCases": [
+        "Projet DIY de difficulté avancée",
+        "Décoration d’un coin café",
+        "Cadeau pour un amateur de miniatures"
+      ],
+      "sources": [
+        { "label": "CUTEBEE — fiche produit", "url": "https://www.cutebee.net/products/cutebee-diy-dollhouse-kit-kit-corner-coffee-shop" }
+      ]
+    },
+    {
+      "id": "cutebee-antique-bookery-kyoto",
+      "name": "CUTEBEE Antique Bookery of Kyoto",
+      "officialName": "CUTEBEE DIY Miniature House | Antique bookery of Kyoto",
+      "brand": "CUTEBEE",
+      "sku": "CB25-CWGC220-OP0301",
+      "category": "Librairie",
+      "summary": "Une librairie vintage de Kyoto avec porte ouvrante, livres anciens et éclairage chaud, pour un projet de 3–5 heures.",
+      "description": "L’Antique Bookery of Kyoto recrée une librairie nostalgique avec disques vintage, poste cassette et chariot de livres. La difficulté indiquée est de 2/5, avec 333 pièces.",
+      "image": "/booknook/images/products/cutebee-antique-bookery-kyoto",
+      "imageAlt": "Book nook CUTEBEE Antique Bookery of Kyoto avec une librairie vintage en bois et des livres anciens",
+      "officialUrl": "https://www.cutebee.net/products/cutebee-diy-miniature-house-antique-bookery-of-kyoto",
+      "imageSource": "https://www.cutebee.net/cdn/shop/files/1_e53bd98d-fd51-441e-92d5-313dc3341f07.png?v=1779156487&width=1024",
+      "price": { "amount": 39.99, "currency": "USD", "label": "39,99 $ US" },
+      "priceDate": "2026-12-20",
+      "availability": "En stock selon la fiche officielle consultée le 20/12/2026",
+      "specs": {
+        "pieces": "333 pièces",
+        "time": "3–5 h",
+        "difficulty": "2/5",
+        "size": "H 17,4 × W 15 × L 14,5 cm"
+      },
+      "features": [
+        "Librairie vintage de Kyoto",
+        "Porte ouvrante",
+        "Éclairage tactile chaud"
+      ],
+      "useCases": [
+        "Premier projet selon le niveau 2/5 du fabricant",
+        "Collection de librairies miniatures",
+        "Cadeau pour un amateur de Kyoto"
+      ],
+      "sources": [
+        { "label": "CUTEBEE — fiche produit", "url": "https://www.cutebee.net/products/cutebee-diy-miniature-house-antique-bookery-of-kyoto" }
+      ]
+    },
+    {
+      "id": "cutebee-parisian-stroll",
+      "name": "CUTEBEE Parisian Stroll",
+      "officialName": "CUTEBEE DIY Book Nook Kit | Parisian Stroll",
+      "brand": "CUTEBEE",
+      "sku": "CB26-BJAA407-OP0301",
+      "category": "Paris",
+      "summary": "Une rue parisienne avec façades fleuries, cafés et tour Eiffel au coucher du soleil, pour 325 pièces.",
+      "description": "Parisian Stroll capture une rue parisienne romantique avec balcons fleuris, cafés et tour Eiffel. Le kit comprend 325 composants, un éclairage LED tactile et un manuel illustré en anglais.",
+      "image": "/booknook/images/products/cutebee-parisian-stroll",
+      "imageAlt": "Book nook CUTEBEE Parisian Stroll avec façades parisiennes, fleurs et tour Eiffel",
+      "officialUrl": "https://www.cutebee.net/products/cutebee-diy-book-nook-kit-parisian-stroll",
+      "imageSource": "https://www.cutebee.net/cdn/shop/files/1_f9206981-ef61-4886-9f38-a4d0518c9610.png?v=1795154800&width=1024",
+      "price": { "amount": 49.99, "currency": "USD", "label": "49,99 $ US" },
+      "priceDate": "2026-12-20",
+      "availability": "En stock selon la fiche officielle consultée le 20/12/2026",
+      "specs": {
+        "pieces": "325 pièces",
+        "time": "4–8 h",
+        "difficulty": "4/5",
+        "size": "H 24,1 × W 19,8 × L 12,6 cm"
+      },
+      "features": [
+        "Rue parisienne avec tour Eiffel",
+        "Balcons fleuris et cafés",
+        "LED tactile et manuel illustré en anglais"
+      ],
+      "useCases": [
+        "Projet DIY de difficulté avancée",
+        "Cadeau pour un amateur de Paris",
+        "Décoration d’une bibliothèque"
+      ],
+      "sources": [
+        { "label": "CUTEBEE — fiche produit", "url": "https://www.cutebee.net/products/cutebee-diy-book-nook-kit-parisian-stroll" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /booknook/404.html
+
+Sitemap: https://tessiala.github.io/booknook/sitemap.xml

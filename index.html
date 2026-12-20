@@ -1,13 +1,250 @@
 <!doctype html>
 <html lang="fr">
   <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bookshelf Studio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TomBookNook — Comparatif book nooks & guides DIY</title>
+    <meta name="description" content="Comparez 6 book nooks Rolife et CUTEBEE : photos, prix datés, difficulté et guides pour choisir votre kit DIY.">
+    <link rel="canonical" href="https://tessiala.github.io/booknook/">
+    <link rel="icon" type="image/svg+xml" href="/booknook/favicon.svg">
+    <link rel="stylesheet" href="./assets/styles.css">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="TomBookNook">
+    <meta property="og:title" content="TomBookNook — Comparatif book nooks & guides DIY">
+    <meta property="og:description" content="Photos, prix datés et guides pour choisir votre book nook.">
+    <meta property="og:url" content="https://tessiala.github.io/booknook/">
+    <meta property="og:image" content="https://tessiala.github.io/booknook/images/og-cover.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TomBookNook — Comparatif book nooks & guides DIY">
+    <meta name="twitter:description" content="Photos, prix datés et guides pour choisir votre book nook.">
+    <meta name="twitter:image" content="https://tessiala.github.io/booknook/images/og-cover.webp">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://tessiala.github.io/booknook/#organization",
+          "name": "TomBookNook",
+          "url": "https://tessiala.github.io/booknook/",
+          "logo": "https://tessiala.github.io/booknook/favicon.svg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://tessiala.github.io/booknook/#website",
+          "url": "https://tessiala.github.io/booknook/",
+          "name": "TomBookNook",
+          "inLanguage": "fr-FR",
+          "publisher": { "@id": "https://tessiala.github.io/booknook/#organization" }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Qu’est-ce qu’un book nook ?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Un book nook est un diorama miniature conçu pour être glissé entre des livres sur une étagère." }
+            },
+            {
+              "@type": "Question",
+              "name": "Quel book nook choisir pour débuter ?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Pour un premier projet, comparez le CUTEBEE Antique Bookery of Kyoto, noté 2/5 par le fabricant, et le Rolife Librairie TGB07, noté 3/5, puis vérifiez les dimensions." }
+            },
+            {
+              "@type": "Question",
+              "name": "Faut-il des piles et de la colle ?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Cela dépend du kit. Les fiches officielles indiquent souvent que les piles et la colle peuvent ne pas être incluses ; consultez la source avant l’achat." }
+            },
+            {
+              "@type": "Question",
+              "name": "Les prix affichés sont-ils garantis ?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Non. Ils sont datés du 20/12/2026 et peuvent changer ; la fiche officielle du vendeur fait foi." }
+            },
+            {
+              "@type": "Question",
+              "name": "Les images sont-elles libres de droits ?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Non. Les photos appartiennent à leurs ayants droit ; elles sont utilisées depuis les pages officielles avec leur source citée." }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/booknook/" aria-label="TomBookNook — accueil">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H11v17H5.5A2.5 2.5 0 0 0 3 22V5.5Z"/><path d="M21 5.5A2.5 2.5 0 0 0 18.5 3H13v17h5.5A2.5 2.5 0 0 1 21 22V5.5Z"/><path d="M8 8h1M15 8h1M8 12h1M15 12h1"/></svg></span>
+          <span>TomBookNook</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle aria-label="Ouvrir le menu">☰</button>
+        <nav class="site-nav" id="site-nav" data-nav aria-label="Navigation principale">
+          <a href="/booknook/" aria-current="page">Accueil</a>
+          <a href="/booknook/comparatif/">Comparatif</a>
+          <a href="/booknook/guide-debutant/">Guide débutant</a>
+          <a href="/booknook/guide-prix/">Prix</a>
+          <a href="/booknook/cadeaux/">Cadeaux</a>
+          <a href="/booknook/a-propos/">À propos</a>
+          <a href="/booknook/contact/">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="container hero" aria-labelledby="hero-title">
+        <div>
+          <span class="eyebrow">Guide francophone des book nooks</span>
+          <h1 id="hero-title">Transformez votre bibliothèque en <span>petit monde miniature</span></h1>
+          <p class="hero-lead">Un book nook est un diorama à glisser entre vos livres. TomBookNook vous aide à choisir un kit avec des photos, des prix datés et des sources officielles.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="/booknook/comparatif/">Comparer les 6 modèles</a>
+            <a class="button button-secondary" href="/booknook/guide-debutant/">Lire le guide débutant</a>
+          </div>
+          <div class="trust-row" aria-label="Engagements éditoriaux">
+            <span>6 modèles vérifiés</span>
+            <span>Images WebP optimisées</span>
+            <span>Prix datés au 20/12/2026</span>
+          </div>
+        </div>
+        <div class="hero-media" data-reveal>
+          <img class="hero-image" src="/booknook/images/products/rolife-sakura-wine-alley-800.webp" srcset="/booknook/images/products/rolife-sakura-wine-alley-400.webp 400w, /booknook/images/products/rolife-sakura-wine-alley-800.webp 800w" sizes="(max-width: 860px) 100vw, 45vw" width="800" height="800" fetchpriority="high" decoding="async" alt="Book nook Rolife Sakura Wine Alley avec une ruelle japonaise illuminée">
+          <span class="hero-chip hero-chip-one">249 pièces</span>
+          <span class="hero-chip hero-chip-two">Montage · 3,5 h</span>
+        </div>
+      </section>
+
+      <section class="section section-paper" aria-labelledby="featured-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Sélection éditoriale</span>
+              <h2 id="featured-title">Nos modèles à comparer en premier</h2>
+              <p>Trois univers différents, des photos officielles et les caractéristiques essentielles pour faire votre choix.</p>
+            </div>
+            <a class="button button-secondary" href="/booknook/comparatif/">Voir tout le comparatif</a>
+          </div>
+          <div class="product-grid">
+            <!-- PRODUCT_CARDS:featured:start -->
+<article class="product-card" id="rolife-sakura-wine-alley" data-product-card data-name="Rolife Sakura Wine Alley TGB11" data-brand="rolife" data-difficulty="3" data-price="49.95">
+  <a class="product-image-link" href="https://tessiala.github.io/booknook/comparatif/#rolife-sakura-wine-alley" aria-label="Voir Rolife Sakura Wine Alley TGB11 dans le comparatif">
+    <img class="product-image" src="/booknook/images/products/rolife-sakura-wine-alley-400.webp" srcset="/booknook/images/products/rolife-sakura-wine-alley-400.webp 400w, /booknook/images/products/rolife-sakura-wine-alley-800.webp 800w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="400" height="400" loading="lazy" decoding="async" alt="Book nook Rolife Sakura Wine Alley avec une ruelle japonaise, des lanternes et des fleurs de cerisier">
+  </a>
+  <div class="product-body">
+    <div class="product-meta"><span class="badge">Rolife</span><span class="badge badge-amber">Japon</span></div>
+    <h3><a href="https://tessiala.github.io/booknook/comparatif/#rolife-sakura-wine-alley">Rolife Sakura Wine Alley TGB11</a></h3>
+    <p class="product-summary">Une ruelle japonaise animée avec izakaya, ramen et lanternes, dans un kit de 249 pièces.</p>
+    <div class="product-specs"><span>249 pièces</span><span>3,5 h</span><span>3/5</span><span>11,1 × 19,5 × 22,1 cm</span></div>
+    <p class="product-price">49,95 €<span class="price-date">Prix officiel constaté le 20/12/2026</span></p>
+    <div class="card-actions">
+      <button class="button button-primary" type="button" disabled data-affiliate-product="rolife-sakura-wine-alley">Lien affilié à configurer</button>
+      <a class="button button-secondary" href="https://www.robotimeonline.com/fr-fr/products/rolife-sakura-wine-alley-diy-book-nook-shelf-insert-kit-tgb11" target="_blank" rel="noopener">Source officielle</a>
+    </div>
+  </div>
+</article>
+<article class="product-card" id="rolife-librairie-tgb07" data-product-card data-name="Rolife Librairie rétro TGB07" data-brand="rolife" data-difficulty="3" data-price="43.95">
+  <a class="product-image-link" href="https://tessiala.github.io/booknook/comparatif/#rolife-librairie-tgb07" aria-label="Voir Rolife Librairie rétro TGB07 dans le comparatif">
+    <img class="product-image" src="/booknook/images/products/rolife-librairie-tgb07-400.webp" srcset="/booknook/images/products/rolife-librairie-tgb07-400.webp 400w, /booknook/images/products/rolife-librairie-tgb07-800.webp 800w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="400" height="400" loading="lazy" decoding="async" alt="Book nook Rolife Librairie rétro avec une vitrine de livres anciens et un intérieur chaleureux">
+  </a>
+  <div class="product-body">
+    <div class="product-meta"><span class="badge">Rolife</span><span class="badge badge-amber">Librairie</span></div>
+    <h3><a href="https://tessiala.github.io/booknook/comparatif/#rolife-librairie-tgb07">Rolife Librairie rétro TGB07</a></h3>
+    <p class="product-summary">Une librairie rétro inspirée de la Librairie de Shakespeare, avec 194 pièces et une insertion sans colle.</p>
+    <div class="product-specs"><span>194 pièces</span><span>3,5 h</span><span>3/5</span><span>20 × 11,5 × 22 cm</span></div>
+    <p class="product-price">43,95 €<span class="price-date">Prix officiel constaté le 20/12/2026</span></p>
+    <div class="card-actions">
+      <button class="button button-primary" type="button" disabled data-affiliate-product="rolife-librairie-tgb07">Lien affilié à configurer</button>
+      <a class="button button-secondary" href="https://www.robotimeonline.com/fr-fr/products/rolife-bookstore-diy-book-nook-shelf-insert-kit-tgb07" target="_blank" rel="noopener">Source officielle</a>
+    </div>
+  </div>
+</article>
+<article class="product-card" id="cutebee-antique-bookery-kyoto" data-product-card data-name="CUTEBEE Antique Bookery of Kyoto" data-brand="cutebee" data-difficulty="2" data-price="39.99">
+  <a class="product-image-link" href="https://tessiala.github.io/booknook/comparatif/#cutebee-antique-bookery-kyoto" aria-label="Voir CUTEBEE Antique Bookery of Kyoto dans le comparatif">
+    <img class="product-image" src="/booknook/images/products/cutebee-antique-bookery-kyoto-400.webp" srcset="/booknook/images/products/cutebee-antique-bookery-kyoto-400.webp 400w, /booknook/images/products/cutebee-antique-bookery-kyoto-800.webp 800w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" width="400" height="400" loading="lazy" decoding="async" alt="Book nook CUTEBEE Antique Bookery of Kyoto avec une librairie vintage en bois et des livres anciens">
+  </a>
+  <div class="product-body">
+    <div class="product-meta"><span class="badge">CUTEBEE</span><span class="badge badge-amber">Librairie</span></div>
+    <h3><a href="https://tessiala.github.io/booknook/comparatif/#cutebee-antique-bookery-kyoto">CUTEBEE Antique Bookery of Kyoto</a></h3>
+    <p class="product-summary">Une librairie vintage de Kyoto avec porte ouvrante, livres anciens et éclairage chaud, pour un projet de 3–5 heures.</p>
+    <div class="product-specs"><span>333 pièces</span><span>3–5 h</span><span>2/5</span><span>H 17,4 × W 15 × L 14,5 cm</span></div>
+    <p class="product-price">39,99 $ US<span class="price-date">Prix officiel constaté le 20/12/2026</span></p>
+    <div class="card-actions">
+      <button class="button button-primary" type="button" disabled data-affiliate-product="cutebee-antique-bookery-kyoto">Lien affilié à configurer</button>
+      <a class="button button-secondary" href="https://www.cutebee.net/products/cutebee-diy-miniature-house-antique-bookery-of-kyoto" target="_blank" rel="noopener">Source officielle</a>
+    </div>
+  </div>
+</article>
+<!-- PRODUCT_CARDS:featured:end -->
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="categories-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Par univers</span>
+              <h2 id="categories-title">Quel décor vous ressemble ?</h2>
+            </div>
+          </div>
+          <div class="category-grid">
+            <a class="category-card" href="/booknook/comparatif/#rolife-sakura-wine-alley"><img src="/booknook/images/products/rolife-sakura-wine-alley-400.webp" width="400" height="400" loading="lazy" alt="Ruelle japonaise du Rolife Sakura Wine Alley"><span>Japon</span></a>
+            <a class="category-card" href="/booknook/comparatif/#cutebee-antique-bookery-kyoto"><img src="/booknook/images/products/cutebee-antique-bookery-kyoto-400.webp" width="400" height="400" loading="lazy" alt="Librairie vintage du CUTEBEE Antique Bookery of Kyoto"><span>Librairie</span></a>
+            <a class="category-card" href="/booknook/comparatif/#cutebee-corner-coffee-shop"><img src="/booknook/images/products/cutebee-corner-coffee-shop-400.webp" width="400" height="400" loading="lazy" alt="Comptoir du CUTEBEE Corner Coffee Shop"><span>Café</span></a>
+            <a class="category-card" href="/booknook/comparatif/#cutebee-parisian-stroll"><img src="/booknook/images/products/cutebee-parisian-stroll-400.webp" width="400" height="400" loading="lazy" alt="Rue parisienne du CUTEBEE Parisian Stroll"><span>Paris</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-paper" aria-labelledby="steps-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Méthode simple</span>
+              <h2 id="steps-title">Choisir son book nook en 3 étapes</h2>
+            </div>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card" data-reveal><span class="step-number">1</span><h3>Définissez votre usage</h3><p>Décoration, cadeau ou premier projet DIY ? L’univers et le niveau de difficulté doivent suivre votre objectif.</p></article>
+            <article class="step-card" data-reveal><span class="step-number">2</span><h3>Comparez les contraintes</h3><p>Vérifiez le nombre de pièces, le temps de montage, les dimensions assemblées et les accessoires nécessaires.</p></article>
+            <article class="step-card" data-reveal><span class="step-number">3</span><h3>Contrôlez le prix total</h3><p>Ajoutez livraison, piles et colle éventuelles. Notre <a href="/booknook/guide-prix/">guide des prix</a> explique la méthode.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="container narrow">
+          <span class="eyebrow">Questions fréquentes</span>
+          <h2 id="faq-title">Tout savoir avant d’acheter</h2>
+          <div class="faq-list">
+            <details><summary>Qu’est-ce qu’un book nook ?</summary><p>Un book nook est un diorama miniature conçu pour être glissé entre des livres sur une étagère. Il peut représenter une rue, une librairie, un café ou un intérieur.</p></details>
+            <details><summary>Quel book nook choisir pour débuter ?</summary><p>Pour un premier projet, comparez le CUTEBEE Antique Bookery of Kyoto, noté 2/5 par le fabricant, et le Rolife Librairie TGB07, noté 3/5, puis vérifiez les dimensions.</p></details>
+            <details><summary>Faut-il des piles et de la colle ?</summary><p>Cela dépend du kit. Les fiches officielles indiquent souvent que les piles et la colle peuvent ne pas être incluses ; consultez la source avant l’achat.</p></details>
+            <details><summary>Les prix affichés sont-ils garantis ?</summary><p>Non. Ils sont datés du 20/12/2026 et peuvent changer ; la fiche officielle du vendeur fait foi.</p></details>
+            <details><summary>Les images sont-elles libres de droits ?</summary><p>Non. Les photos appartiennent à leurs ayants droit ; elles sont utilisées depuis les pages officielles avec leur source citée.</p></details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/booknook/"><span class="brand-mark" aria-hidden="true">📚</span><span>TomBookNook</span></a>
+            <p>Guides, comparatifs et prix datés pour choisir votre book nook.</p>
+            <p data-affiliate-status>Liens affiliés à configurer : aucun lien affilié n’est actif pour le moment.</p>
+          </div>
+          <div><h2>Explorer</h2><ul class="footer-links"><li><a href="/booknook/comparatif/">Comparatif</a></li><li><a href="/booknook/guide-debutant/">Guide débutant</a></li><li><a href="/booknook/guide-prix/">Guide des prix</a></li><li><a href="/booknook/cadeaux/">Idées cadeaux</a></li></ul></div>
+          <div><h2>Informations</h2><ul class="footer-links"><li><a href="/booknook/a-propos/">À propos</a></li><li><a href="/booknook/contact/">Contact</a></li><li><a href="/booknook/mentions-legales/">Mentions légales</a></li><li><a href="/booknook/politique-de-confidentialite/">Confidentialité</a></li></ul></div>
+        </div>
+        <div class="footer-bottom"><span>© <span data-year>2026</span> TomBookNook</span><span>Photos : sources officielles citées sur chaque fiche.</span></div>
+      </div>
+    </footer>
+    <script type="module" src="./assets/main.js"></script>
   </body>
 </html>
