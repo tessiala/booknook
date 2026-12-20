@@ -1,0 +1,28 @@
+# TomBookNook
+
+> Guide francophone de book nooks avec comparatifs, photos officielles, prix datés et guides DIY.
+
+## Pages
+
+- [Accueil](https://tessiala.github.io/booknook/)
+- [Comparatif de 6 book nooks](https://tessiala.github.io/booknook/comparatif/)
+- [Guide débutant](https://tessiala.github.io/booknook/guide-debutant/)
+- [Guide des prix](https://tessiala.github.io/booknook/guide-prix/)
+- [Idées cadeaux](https://tessiala.github.io/booknook/cadeaux/)
+- [À propos](https://tessiala.github.io/booknook/a-propos/)
+- [Contact](https://tessiala.github.io/booknook/contact/)
+- [Mentions légales](https://tessiala.github.io/booknook/mentions-legales/)
+- [Politique de confidentialité](https://tessiala.github.io/booknook/politique-de-confidentialite/)
+
+## Produits vérifiés le 20/12/2026
+
+- Rolife Sakura Wine Alley TGB11 — 49,95 EUR — 249 pièces — difficulté 3/5 — https://www.robotimeonline.com/fr-fr/products/rolife-sakura-wine-alley-diy-book-nook-shelf-insert-kit-tgb11
+- Rolife Sakura Densya TGB01 — 43,95 EUR — 340 pièces — difficulté 4/5 — https://www.robotimeonline.com/fr-fr/products/rolife-sakura-densya-3d-wooden-diy-miniature-house-book-nook-tgb01
+- Rolife Librairie rétro TGB07 — 43,95 EUR — 194 pièces — difficulté 3/5 — https://www.robotimeonline.com/fr-fr/products/rolife-bookstore-diy-book-nook-shelf-insert-kit-tgb07
+- CUTEBEE Corner Coffee Shop — 49,99 USD — 294 pièces — difficulté 4/5 — https://www.cutebee.net/products/cutebee-diy-dollhouse-kit-kit-corner-coffee-shop
+- CUTEBEE Antique Bookery of Kyoto — 39,99 USD — 333 pièces — difficulté 2/5 — https://www.cutebee.net/products/cutebee-diy-miniature-house-antique-bookery-of-kyoto
+- CUTEBEE Parisian Stroll — 49,99 USD — 325 pièces — difficulté 4/5 — https://www.cutebee.net/products/cutebee-diy-book-nook-kit-parisian-stroll
+
+## Affiliation
+
+Les liens affiliés sont inactifs tant que le programme n’est pas configuré. Les boutons d’achat sont désactivés et les sources officielles restent accessibles.
